@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My world — Радченко Надія</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3e8ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Сторінка не розтягується на весь широкий екран */
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  background: #6b21a8;
+  color: white;
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.main {
+  background: #e9d5ff;
+  border: 2px solid #9333ea;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #4c1d95;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.card {
+  background: #c084fc;
+  color: #2e1065;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:last-child {
+  margin-bottom: 0;
+}
+
+/* Легкий ефект при наведенні мишкою */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(107, 33, 168, 0.3);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Місце для фото: текст рівно по центру */
+.photo {
+  background: #7e22ce;
+  color: white;
+  width: 120px;
+  height: 160px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 14px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* Коли вставите справжнє фото, воно заповнить рамку */
+.photo img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  margin: -10px;
+}
+
+.text-box {
+  flex: 1;
+}
+
+.nav {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.nav a {
+  display: inline-block;
+  background: #6b21a8;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+.nav a:hover {
+  background: #7e22ce;
+}
+
+.footer {
+  background: #e9d5ff;
+  color: #4c1d95;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 15px;
+  border: 2px solid #9333ea;
+}
+
+/* На телефоні фото стає над текстом */
+@media (max-width: 500px) {
+  .header {
+    font-size: 26px;
+  }
+  .row {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">My world</div>
+
+  <div class="main">
+    <div class="subtitle">ПРО МЕНЕ</div>
+
+    <div class="card">
+      <div class="row">
+        <!-- Щоб додати фото, замініть текст на: <img src="images/dance.jpg" alt="Бальні танці"> -->
+        <div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+        <div class="text-box">Я закінчила хореографічну школу з бальним напрямом.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      У 9 класі зайняла 3 місце в міській олімпіаді з математики.
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <!-- Щоб додати фото, замініть текст на: <img src="images/rocket.jpg" alt="Ракетомоделювання"> -->
+        <div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+        <div class="text-box">Займаюсь ракетомоделюванням.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      Вмію грати на фортепіано.
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <!-- Щоб додати фото, замініть текст на: <img src="images/band.jpg" alt="Кавер-гурт Under the cover"> -->
+        <div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+        <div class="text-box">Є учасницею кавер-гурту Under the cover.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav"><a href="index.html">← Портфоліо</a></div>
+
+  <div class="footer">2026 © Радченко Надія</div>
+
+</div>
+</body>
+</html>

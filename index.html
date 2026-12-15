@@ -1,25 +1,110 @@
-<html>
+<!DOCTYPE html>
+<html lang="uk">
 <head>
-  <style>
-    body {
-      height: 100vh;
-      background: pink;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    .big {
-      width: 100%;
-      height: 300px;
-      background: #FF1493;
-     
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфоліо — Радченко Надія</title>
+<style>
+body {
+background: #f3e8ff;
+font-family: Arial, sans-serif;
+}
+.header {
+background: #6b21a8;
+color: white;
+text-align: center;
+font-size: 32px;
+font-weight: bold;
+padding: 15px;
+border-radius: 15px;
+margin-bottom: 15px;
+}
+.main {
+background: #e9d5ff;
+border: 2px solid #9333ea;
+border-radius: 15px;
+padding: 15px;
+margin-bottom: 15px;
+}
+.credo {
+text-align: center;
+font-size: 18px;
+font-weight: bold;
+color: #4c1d95;
+margin-bottom: 20px;
+}
+.container {
+display: flex;
+align-items: flex-start;
+}
+.photo {
+background: #7e22ce;
+color: white;
+width: 120px;
+height: 160px;
+border-radius: 15px;
+text-align: center;
+font-weight: bold;
+font-size: 14px;
+padding-top: 65px;
+margin-right: 15px;
+flex-shrink: 0;
+}
+.block {
+background: #c084fc;
+color: #2e1065;
+flex: 1;
+border-radius: 15px;
+padding: 15px;
+font-size: 15px;
+}
+.line {
+margin-bottom: 12px;
+}
+.nav {
+text-align: center;
+margin-bottom: 15px;
+}
+.nav a {
+display: inline-block;
+background: #6b21a8;
+color: white;
+text-decoration: none;
+font-weight: bold;
+padding: 10px 20px;
+border-radius: 15px;
+}
+.nav a:hover {
+background: #7e22ce;
+}
+.footer {
+background: #e9d5ff;
+color: #4c1d95;
+text-align: center;
+font-size: 14px;
+font-weight: bold;
+padding: 12px;
+border-radius: 15px;
+border: 2px solid #9333ea;
+}
+</style>
 </head>
 <body>
-
-  <h1>Портфоліо</h1>
-  <div class=«big»></div>
-
+<div class="header">ПОРТФОЛІО</div>
+<div class="main">
+<div class="credo">МОЄ ЖИТТЄВЕ КРЕДО</div>
+<div class="container">
+<!-- Щоб додати фото, замініть текст на: <img src="images/photo.jpg" alt="Радченко Надія" width="120" height="160"> -->
+<div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+<div class="block">
+<div class="line"><b>Ім’я та прізвище:</b> Радченко Надія</div>
+<div class="line"><b>Дата народження:</b> 30.09.2010</div>
+<div class="line"><b>Місце навчання:</b> Ніжинський міський ліцей при НДУ імені Миколи Гоголя</div>
+<div class="line"><b>Сфери інтересів:</b> бальні танці, каверденс, фортепіано, ракетомоделювання</div>
+</div>
+</div>
+</div>
+<div class="nav"><a href="world.html">My world →</a></div>
+<div class="footer">2026 © Радченко Надія</div>
 </body>
 </html>
